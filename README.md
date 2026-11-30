@@ -33,7 +33,7 @@ NITDA Cybersecurity Professional & Associate
 📫 Let’s Connect
 LinkedIn: linkedin.com/in/sanya-odunfa
 
-Email: fausmog@gmail.com
+Email: sanyasmog@gmail.com
 
 💡 I’m open to opportunities in SOC, cybersecurity analysis, IAM, or any role where I can help organizations build a stronger security posture.
 
